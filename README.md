@@ -41,6 +41,6 @@ The full exact-diagonalization run overwrites both CSV files. Calculations throu
 
 If this code is useful in your work, please cite:
 
-> Shuai Zeng, “Thermally Activated Long-Range Entanglement from Non-Abelian Conservation Laws” (2026).
+> Shuai Zeng, “Thermally Activated Long-Range Entanglement from Non-Abelian Conservation Laws,” arXiv:2607.12710 [quant-ph] (2026).
 
-The arXiv identifier or journal DOI can be added here when available.
+Preprint: https://arxiv.org/abs/2607.12710
